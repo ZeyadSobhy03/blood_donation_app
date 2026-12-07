@@ -6,7 +6,7 @@ import 'package:blood_donation_app/presentation/role/hospital/tabs/find_donor/se
 import 'package:blood_donation_app/presentation/role/hospital/tabs/find_donor/section/qr_warning_card.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/find_donor/widgets/contact_donor_header.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/home/section/request_header.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../../../l10n/app_localizations.dart';
 
 class ConfirmDonationDialog extends StatefulWidget {

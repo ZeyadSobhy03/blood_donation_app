@@ -11,7 +11,7 @@ import 'package:blood_donation_app/presentation/role/hospital/tabs/profile/widge
 import 'package:blood_donation_app/presentation/role/hospital/tabs/profile/widgets/security_settings_dialog.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/profile/widgets/custom_settings_tile.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/profile/widgets/working_hours_dialog.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

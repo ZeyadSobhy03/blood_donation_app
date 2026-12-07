@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart'; // Required for Locale
+import 'package:material_ui/material_ui.dart'; // Required for Locale
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:hive_ce/hive.dart';
 

@@ -8,7 +8,7 @@ import 'package:blood_donation_app/core/widgets/states/custom_loading_widget.dar
 import 'package:blood_donation_app/presentation/role/admin/tabs/analytics/presentation/view/section/analytics_card.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/find_donor/widgets/hospital_title.dart';
 import 'package:blood_donation_app/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../../core/utils/ai_prediction_localizer.dart';

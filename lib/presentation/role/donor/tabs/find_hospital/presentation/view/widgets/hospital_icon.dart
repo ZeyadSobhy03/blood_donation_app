@@ -1,5 +1,5 @@
 import 'package:blood_donation_app/core/resources/colors/color_manger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class HospitalIcon extends StatelessWidget {
   const HospitalIcon({super.key});

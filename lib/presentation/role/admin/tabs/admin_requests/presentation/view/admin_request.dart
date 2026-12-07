@@ -9,7 +9,7 @@ import 'package:blood_donation_app/core/widgets/states/custom_loading_widget.dar
 import 'package:blood_donation_app/l10n/app_localizations.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_requests/presentation/view/widgets/custom_request_card.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_requests/presentation/view/widgets/custom_stat_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../hospital/tabs/find_donor/widgets/hospital_title.dart';

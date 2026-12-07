@@ -7,7 +7,7 @@ import 'package:blood_donation_app/core/widgets/states/custom_loading_widget.dar
 import 'package:blood_donation_app/presentation/authentication/donor_authentication/presentation/error_mapper.dart';
 import 'package:blood_donation_app/presentation/role/donor/tabs/donate/presentation/view_model/appointments/appointments_view_model.dart';
 import 'package:blood_donation_app/presentation/role/donor/tabs/donate/data/model/appointment/appointment_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

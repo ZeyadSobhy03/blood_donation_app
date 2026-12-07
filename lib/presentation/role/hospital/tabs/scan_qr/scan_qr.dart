@@ -13,7 +13,7 @@ import 'package:blood_donation_app/presentation/role/hospital/tabs/home/appointm
 import 'package:blood_donation_app/presentation/role/hospital/tabs/home/section/appointments/widgets/eligibility_checklist_screen.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/home/section/appointments/widgets/manual_code_entry_screen.dart';
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../../../../core/utils/error_localizer.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

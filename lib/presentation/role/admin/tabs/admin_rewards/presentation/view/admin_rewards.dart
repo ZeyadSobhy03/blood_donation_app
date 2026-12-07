@@ -4,7 +4,7 @@ import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/pr
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/presentation/view/section/tabs/overview_tab.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/presentation/view/section/rewards_header.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/presentation/view/section/custom_rewards_tab.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../l10n/app_localizations.dart';
 

@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:blood_donation_app/presentation/maps/widgets/build_app_bar.dart';
 import 'package:blood_donation_app/presentation/maps/widgets/build_location_card.dart';
 import 'package:blood_donation_app/presentation/maps/widgets/build_zoom_controls.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 
 import '../../../core/resources/models/coordinates.dart';

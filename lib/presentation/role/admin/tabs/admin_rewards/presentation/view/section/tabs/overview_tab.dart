@@ -8,7 +8,7 @@ import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/pr
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/presentation/view/section/top_redeemed_rewards_card.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/presentation/view/section/total_points_card.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/presentation/view_model/admin_rewards_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../../../../l10n/app_localizations.dart';

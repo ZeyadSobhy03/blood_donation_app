@@ -18,7 +18,7 @@ import 'package:blood_donation_app/presentation/role/donor/tabs/notifications/pr
 import 'package:blood_donation_app/presentation/role/donor/tabs/request_screen/request_screen.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/notifications/presentation/view/notifications.dart';
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../presentation/authentication/admin_authentication/presentation/view/admin_authentication.dart';

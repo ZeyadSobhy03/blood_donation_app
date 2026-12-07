@@ -12,7 +12,7 @@ import 'package:blood_donation_app/presentation/role/donor/tabs/rewards/widgets/
 import 'package:blood_donation_app/presentation/role/donor/tabs/rewards/widgets/custom_history_item.dart';
 import 'package:blood_donation_app/presentation/role/donor/tabs/rewards/widgets/custom_redeem_card.dart';
 import 'package:blood_donation_app/presentation/role/donor/tabs/rewards/presentation/view_model/rewards_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../core/utils/error_localizer.dart';

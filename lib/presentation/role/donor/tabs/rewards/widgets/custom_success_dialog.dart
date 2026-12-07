@@ -1,6 +1,6 @@
 import 'package:blood_donation_app/core/widgets/custom_text.dart';
 import 'package:blood_donation_app/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CustomSuccessDialog extends StatelessWidget {
   const CustomSuccessDialog({super.key});

@@ -3,7 +3,7 @@ import 'package:blood_donation_app/l10n/app_localizations.dart';
 import 'package:blood_donation_app/presentation/role/donor/tabs/rewards/badges_tab.dart';
 import 'package:blood_donation_app/presentation/role/donor/tabs/rewards/presentation/view_model/user_points_view_model.dart';
 import 'package:blood_donation_app/presentation/role/donor/tabs/rewards/rewards_tab.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class RewardsScreen extends StatefulWidget {

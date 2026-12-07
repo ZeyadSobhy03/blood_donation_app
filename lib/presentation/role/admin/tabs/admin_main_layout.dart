@@ -5,7 +5,7 @@ import 'package:blood_donation_app/presentation/role/admin/tabs/analytics/presen
 import 'package:blood_donation_app/presentation/role/admin/tabs/dashboard/presentation/view/dashboard.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/system_settings/presentation/view/system_settings.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/users/presentation/view/users.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../l10n/app_localizations.dart';
 
 class AdminMainLayout extends StatefulWidget {

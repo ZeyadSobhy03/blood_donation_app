@@ -9,7 +9,7 @@ import 'package:blood_donation_app/presentation/role/donor/tabs/profile/presenta
 import 'package:blood_donation_app/presentation/role/donor/tabs/profile/presentation/view/edit_profile/presentation/view/section/edit_navigation.dart';
 import 'package:blood_donation_app/presentation/role/donor/tabs/profile/presentation/view/edit_profile/presentation/view_model/edit_profile_view_model.dart';
 import 'package:blood_donation_app/presentation/role/donor/tabs/profile/presentation/view_model/profile/profile_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class EditProfileDialog extends StatefulWidget {

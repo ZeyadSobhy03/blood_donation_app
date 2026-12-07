@@ -5,7 +5,7 @@ import 'package:blood_donation_app/presentation/role/hospital/tabs/find_donor/wi
 
 import 'package:blood_donation_app/presentation/role/hospital/tabs/find_donor/widgets/contact_tile.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/find_donor/widgets/note_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../../../../../l10n/app_localizations.dart';

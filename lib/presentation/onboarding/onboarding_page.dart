@@ -3,7 +3,7 @@ import 'package:blood_donation_app/presentation/onboarding/model/onboarding_mode
 import 'package:blood_donation_app/presentation/onboarding/section/onboarding_navigation_buttons.dart';
 import 'package:blood_donation_app/presentation/onboarding/section/onboarding_page_indicators.dart';
 import 'package:blood_donation_app/presentation/onboarding/section/onboarding_page_item.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/widgets/language_toggle.dart';
 

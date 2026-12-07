@@ -5,7 +5,7 @@ import 'package:blood_donation_app/presentation/role/hospital/tabs/history/prese
 import 'package:blood_donation_app/presentation/role/hospital/tabs/history/widgets/custom_request_card.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/history/widgets/custom_summary_item.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/history/widgets/recent_request_detail_dialog.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../l10n/app_localizations.dart';

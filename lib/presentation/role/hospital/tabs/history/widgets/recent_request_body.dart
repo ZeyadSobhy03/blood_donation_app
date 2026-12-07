@@ -1,6 +1,6 @@
 import 'package:blood_donation_app/core/resources/models/blood_request.dart';
 import 'package:blood_donation_app/presentation/role/hospital/tabs/history/widgets/request_detail_row.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../l10n/app_localizations.dart';
 

@@ -3,7 +3,7 @@ import 'package:blood_donation_app/core/utils/tier_data.dart';
 import 'package:blood_donation_app/core/utils/tier_utils.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/data/model/admin_rewards_data_model.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/admin_rewards/presentation/view/section/custom_tier_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../l10n/app_localizations.dart';
 

@@ -7,7 +7,7 @@ import 'package:blood_donation_app/core/widgets/states/custom_error_widget.dart'
 import 'package:blood_donation_app/core/widgets/states/custom_loading_widget.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/dashboard/presentation/view/section/show_all_donors_dialog.dart';
 import 'package:blood_donation_app/presentation/role/admin/tabs/dashboard/presentation/view/widgets/donor_tile.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../../../l10n/app_localizations.dart';

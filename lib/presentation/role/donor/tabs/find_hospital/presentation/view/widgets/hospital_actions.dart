@@ -1,5 +1,5 @@
 import 'package:blood_donation_app/presentation/role/donor/tabs/find_hospital/data/model/nearby_hospitals.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'contact_hospital_button.dart';
 import 'navigate_hospital_button.dart';

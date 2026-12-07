@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ColorManger {
   static const Color amber = Color(0xFFF59E0B);
