@@ -320,32 +320,6 @@ assets/                   App images, documents, and vector assets
 photos/                   Original screenshot files; shown in this README
 ```
 
-## Run locally
-
-### Requirements
-
-- Flutter SDK compatible with the Dart constraint in `pubspec.yaml` (`^3.9.0`).
-- Firebase configured for the platform you plan to run.
-- Access to a compatible LifeLink API for server-backed features.
-
-### Steps
-
-```bash
-git clone https://github.com/ZeyadSobhy03/blood_donation_app.git
-cd blood_donation_app
-flutter pub get
-flutter run
-```
-
-For web, run `flutter run -d chrome`. You can also open the project in Android Studio or VS Code and select an emulator, simulator, browser, or connected device.
-
-### Configuration
-
-- Configure your Firebase project in `lib/firebase_options.dart` before using Firebase-backed features.
-- The API base URL is configured in `lib/core/resources/api_manger/api_constants.dart`; point it to a reachable backend for your environment.
-- Maps, location, camera/QR scanning, and notifications may need platform permissions or API keys. Review the Android and iOS configuration for the target device.
-
----
 
 <div align="center">
 
